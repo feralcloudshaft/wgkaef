@@ -1,0 +1,17 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.DS_Store
+*.swp
+*.swo
+*~
+*.bak
+TRADE-*.md
+TRADE-REPORT.pdf
+trade_report_data.json
